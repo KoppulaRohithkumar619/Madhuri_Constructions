@@ -34,17 +34,18 @@ export const allservices = [
       "Professional design and planning services to create efficient and innovative spaces tailored to client needs.",
   },
   {
-    icon: document,
-    title: "Documentation",
-    about:
-      "Detailed documentation for all project stages, providing clear records and ensuring compliance with industry standards.",
-  },
-  {
     icon: paint,
     title: "Interior Design",
     about:
       "Creative interior design services to craft comfortable and visually stunning spaces that reflect individual style.",
   },
+  {
+    icon: document,
+    title: "Digital land Surveys",
+    about:
+      "Accurate digital land surveys deliver precise measurements, mapping boundaries, enhancing planning and legal verification efficiently.",
+  },
+
   {
     icon: support,
     title: "Customer Support",

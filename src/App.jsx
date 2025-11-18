@@ -19,7 +19,7 @@ function App() {
       <Hero/>
       <About/>
       <Services/>
-      <Portfolio/>
+      {/* <Portfolio/> */}
       <Working/>
       <Testimonials/>
       <Contact/>
